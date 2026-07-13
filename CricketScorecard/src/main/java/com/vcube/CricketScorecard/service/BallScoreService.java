@@ -442,6 +442,7 @@ public class BallScoreService {
         ballScoreRepository.deleteById(id);
     }
     
+    // GET BALL LABEL
     public String getBallLabel(BallScore ball) {
 
         if (ball.getWicketType() != null
